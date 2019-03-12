@@ -629,7 +629,7 @@ As a last resort, you can use a special sequence of characters. Those sequences 
 в рамке
 
 == Вставка изображений определенного размера (50 пикс.) ==
-[[File:Minecraft.png|50px]]
+[[File:Minecra![картинка](http://asu.ugatu.ac.ru/_themes/blue/images/left_logo_asu2.gif)ft.png|50px]]
 
 == Галерея изображений ==
 <gallery widths=60px heights=60px perrow=7 caption="Крутые парни">
