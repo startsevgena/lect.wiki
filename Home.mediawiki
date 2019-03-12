@@ -1,4 +1,3 @@
-
 =Разметка для форматирования текста=
 ==Курсивный текст==
 ''Курсив''<br />
@@ -431,7 +430,9 @@ As a last resort, you can use a special sequence of characters. Those sequences 
 |}
 
 = Ссылки =
-Нумерованная ссылка: [https://www.facebook.com/groups/530724050768962/learning_content/?filter=619535465166520] <br>
+Внутренняя ссылка (страница на данном сайте с MediaWiki): [[Заглавная страница]] <br>
+Внутренняя ссылка с переходом (пользователь MediaWiki): [[Student:16130171|16130171]] <br>
+Нумерованная ссылка: [http://10.61.2.66/index.php/16130171#.D0.A0.D0.B0.D0.B7.D0.BC.D0.B5.D1.82.D0.BA.D0.B0_.D0.B4.D0.BB.D1.8F_.D1.84.D0.BE.D1.80.D0.BC.D0.B0.D1.82.D0.B8.D1.80.D0.BE.D0.B2.D0.B0.D0.BD.D0.B8.D1.8F_.D1.82.D0.B5.D0.BA.D1.81.D1.82.D0.B0] <br>
 Ссылка на почту: [mailto:info@example.org пример] <br>
 
 = Таблицы =
@@ -629,7 +630,7 @@ As a last resort, you can use a special sequence of characters. Those sequences 
 в рамке
 
 == Вставка изображений определенного размера (50 пикс.) ==
-[[File:Minecra![картинка](http://asu.ugatu.ac.ru/_themes/blue/images/left_logo_asu2.gif)ft.png|50px]]
+[[http://asu.ugatu.ac.ru/_themes/blue/images/left_logo_asu2.gif|50px]]
 
 == Галерея изображений ==
 <gallery widths=60px heights=60px perrow=7 caption="Крутые парни">
@@ -663,3 +664,15 @@ File:Minecraft.png
         ...
  )
 </source>
+
+= Математические формулы =
+
+{{math|<var>&alpha;</var>}}
+{{math|''f''(<var>x</var>) {{=}} <var>x</var><sup>2</sup>}}
+{{math|{{radical|2}}}}
+{{math|{{radical|1 &minus; ''e''&sup2;}}}}
+
+<math>\alpha</math>
+<math> f(x) = x^2\,</math>
+<math>\sqrt{2}</math>
+<math>\sqrt{1-e^2}</math>
